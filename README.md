@@ -15,7 +15,7 @@ Developed an interactive Sales Performance Dashboard using Tableau to analyze sa
 - Excel / CSV Dataset
 
 ## Dashboard Preview
-![Sales Dashboard](sales_dashboard.png)
+![Sales Dashboard](dashboard.png.png)
 
 ## Tableau Public Dashboard
 https://public.tableau.com/views/SuperstoreSalesPerformanceDashboard_17821308481010/SuperstoreSalesPerformanceDashboard?:language=en-
